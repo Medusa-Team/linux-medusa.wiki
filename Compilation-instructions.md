@@ -13,7 +13,7 @@ Following packages are required to compile kernel with Medusa:
 
 For Debian-based systems you can copy-paste the following command:
 
-`sudo apt-get install fakeroot build-essential kernel-package git bison flex libncurses-dev libelf-dev`
+`sudo apt install fakeroot build-essential kernel-package git bison flex libncurses-dev libelf-dev`
 
 # Compilation
 
