@@ -1,0 +1,1 @@
+Medusa currently supports these hooks:
