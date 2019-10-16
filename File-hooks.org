@@ -1,0 +1,60 @@
+Valid for Linux 5.3
+
+| HOOK                 | AppArmor | SELinux | Smack | TOMOYO | Medusa       |
+|----------------------+----------+---------+-------+--------+--------------|
+| path_unlink          |        1 |         |       |      1 | NA returns 0 |
+| path_mkdir           |        1 |         |       |      1 | NA returns 0 |
+| path_rmdir           |        1 |         |       |      1 | 1            |
+| path_mknod           |        1 |         |       |      1 | NA returns 0 |
+| path_truncate        |        1 |         |       |      1 | NA returns 0 |
+| path_symlink         |        1 |         |       |      1 | NA returns 0 |
+| path_link            |        1 |         |       |      1 | NA FUCK      |
+| path_rename          |        1 |         |       |      1 | returns 0    |
+| path_chmod           |        1 |         |       |      1 | NA FUCK      |
+| path_chown           |        1 |         |       |      1 | NA FUCK      |
+| path_chroot          |          |         |       |      1 | NA returns 0 |
+| inode_alloc_security |          |       1 |     1 |        | 1            |
+| inode_free_security  |          |       1 |       |        | 1            |
+| inode_init_security  |          |       1 |     1 |        |              |
+| inode_create         |          |       1 |       |        | returns 0    |
+| inode_link           |          |       1 |     1 |        | returns 0    |
+| inode_unlink         |          |       1 |     1 |        | NA           |
+| inode_symlink        |          |       1 |       |        | returns 0    |
+| inode_mkdir          |          |       1 |       |        | NA           |
+| inode_rmdir          |          |       1 |     1 |        | NA           |
+| inode_mknod          |          |       1 |       |        | returns 0    |
+| inode_rename         |          |       1 |     1 |        | NA           |
+| inode_readlink       |          |       1 |       |        | returns 0    |
+| inode_follow_link    |          |       1 |       |        | NA           |
+| inode_permission     |          |       1 |     1 |        | returns 0    |
+| inode_setattr        |          |       1 |     1 |        | NA           |
+| inode_getattr        |        1 |       1 |     1 |      1 | NA           |
+| inode_setxattr       |          |       1 |     1 |        | NA           |
+| inode_post_setxattr  |          |       1 |     1 |        | NA           |
+| inode_getxattr       |          |       1 |     1 |        | NA           |
+| inode_listxattr      |          |       1 |       |        | NA           |
+| inode_removexattr    |          |       1 |     1 |        | NA           |
+| inode_need_killpriv  |          |         |       |        | NA           |
+| inode_killpriv       |          |         |       |        | NA           |
+| inode_getsecurity    |          |       1 |     1 |        | NA           |
+| inode_setsecurity    |          |       1 |     1 |        | NA           |
+| inode_listsecurity   |          |       1 |     1 |        | NA           |
+| inode_getsecid       |          |       1 |     1 |        | NA           |
+| inode_copy_up        |          |       1 |       |        |              |
+| inode_copy_up_xattr  |          |       1 |       |        |              |
+| kernfs_init_security |          |       1 |       |        |              |
+| file_permission      |        1 |       1 |       |        | NA           |
+| file_alloc_security  |        1 |       1 |     1 |        | NA           |
+| file_free_security   |        1 |         |       |        | NA           |
+| file_ioctl           |          |       1 |     1 |      1 | NA           |
+| mmap_addr            |          |       1 |     1 |        | NA           |
+| mmap_file            |        1 |       1 |     1 |        | NA           |
+| file_mprotect        |        1 |       1 |       |        | NA           |
+| file_lock            |        1 |       1 |     1 |        | NA           |
+| file_fcntl           |          |       1 |     1 |      1 | NA           |
+| file_set_fowner      |          |       1 |     1 |        | NA           |
+| file_send_sigiotask  |          |       1 |     1 |        | NA           |
+| file_receive         |        1 |       1 |     1 |        | NA           |
+| file_open            |        1 |         |       |      1 | FUCK         |
+|----------------------+----------+---------+-------+--------+--------------|
+| TOTAL                |       19 |      39 |    26 |     15 | 3            |
