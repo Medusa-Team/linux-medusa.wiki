@@ -29,10 +29,11 @@ Following packages are required to compile kernel with Medusa:
 * libncurses-dev
 * libelf-dev
 * bs
+* _libssl-dev_
 
 For Debian 11 (bullseye) you can copy-paste the following command:
 
-`sudo apt install fakeroot build-essential git bison flex libncurses-dev libelf-dev bs`
+`sudo apt install fakeroot build-essential git bison flex libncurses-dev libelf-dev bs libssl-dev`
 
 # Compilation
 
@@ -40,3 +41,13 @@ Run the `build.sh` script.
 If you aren't going to use the kernel debugger, compile it with the `--nogdb` flag:
 
 `./build.sh --nogdb`
+
+## Manual compilation
+
+Use following commands:
+
+```
+make -j <N_CORES>
+sudo make modules_install 
+sudo make install
+```
