@@ -28,12 +28,12 @@ Following packages are required to compile kernel with Medusa:
 * flex
 * libncurses-dev
 * libelf-dev
-* bs
+* bc
 * _libssl-dev_
 
 For Debian 11 (bullseye) you can copy-paste the following command:
 
-`sudo apt install fakeroot build-essential git bison flex libncurses-dev libelf-dev bs libssl-dev`
+`sudo apt install fakeroot build-essential git bison flex libncurses-dev libelf-dev bc libssl-dev`
 
 # Compilation
 
