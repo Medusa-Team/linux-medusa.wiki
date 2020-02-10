@@ -32,10 +32,11 @@ Following packages are required to compile kernel with Medusa:
 * bc
 * _libssl-dev_
 * rsync
+* dwarves
 
 For Debian 11 (bullseye) you can copy-paste the following command:
 
-`sudo apt install fakeroot build-essential git bison flex libncurses-dev libelf-dev bc libssl-dev rsync`
+`sudo apt install fakeroot build-essential git bison flex libncurses-dev libelf-dev bc libssl-dev rsync dwarves`
 
 # Compilation
 
