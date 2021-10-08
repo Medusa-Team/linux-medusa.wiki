@@ -10,3 +10,7 @@ Medusa is a unique security module for the Linux operating system. This reposito
 Wiki documentation of Medusa is a WIP. Currently, theses about Medusa are available in [separate repository](https://github.com/Medusa-Team/works-about-medusa).
 
 Small selection of Linux documentation resources is available [here](https://github.com/Medusa-Team/linux-medusa/wiki/Linux-Kernel-Documentation).
+
+## Debugging
+
+For debugging on Windows see [this guide](https://gist.github.com/Programator2/4e655bb1314bc07460980c7b7aee90ef).
